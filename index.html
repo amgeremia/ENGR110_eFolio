@@ -481,7 +481,7 @@
         <div>
           <div class="home-meta">Gus &nbsp;&middot;&nbsp; Engineering 2 &nbsp;&middot;&nbsp; SCU &nbsp;&middot;&nbsp; Fall 2026</div>
           <h1>Engr 2 <em>Project</em> Portfolio</h1>
-          <p class="home-lede">Six hands-on design projects &mdash; laser cutting, vinyl, enclosures and 3D printing &mdash; documented from first sketch to finished piece.</p>
+          <p class="home-lede">Six hands-on design projects &mdash; laser cutting, vinyl, enclosures, 3D printing and CNC carving &mdash; documented from first sketch to finished piece.</p>
           <div class="hero-actions">
             <a class="btn btn-primary" href="#projects-grid" onclick="document.getElementById('projects-grid').scrollIntoView({behavior:'smooth'});return false;">See the work <span class="arr">&darr;</span></a>
             <a class="btn btn-ghost" href="#about">About me</a>
@@ -500,7 +500,7 @@
         <a class="pcard w7" href="#p2" style="--c:var(--teal);--c-deep:#1f5c58;--c-tint:#e9f2f1"><div class="ph"><img src="images/P2_v3_lit.jpg" alt="Acrylic LED Sign" loading="lazy"></div><div class="meta"><div><span class="pill">Project 02</span><div class="title">Acrylic LED Sign</div><div class="desc">An edge-lit Narnia lamppost, three versions deep.</div></div><span class="go">&rarr;</span></div></a>
         <a class="pcard w7" href="#p3" style="--c:var(--peach);--c-deep:#c4501c;--c-tint:#fff1e8"><div class="ph"><img src="images/P3_front.jpg" alt="2D to 3D" loading="lazy"></div><div class="meta"><div><span class="pill">Project 03</span><div class="title">2D to 3D</div><div class="desc">A Bluetooth speaker rehoused in laser-cut plywood.</div></div><span class="go">&rarr;</span></div></a>
         <a class="pcard w5" href="#p4" style="--c:var(--lavender);--c-deep:#5b3fc9;--c-tint:#f3effd"><div class="ph"><img src="images/P4_charging.jpg" alt="Phone Stand" loading="lazy"></div><div class="meta"><div><span class="pill">Project 04</span><div class="title">Phone Stand</div><div class="desc">A 3D-printed charging stand sized to my phone.</div></div><span class="go">&rarr;</span></div></a>
-        <a class="pcard w5 soon" href="#p5" style="--c:var(--pink);--c-deep:#cc1f5f;--c-tint:#ffeef4"><div class="ph"><span>05</span></div><div class="meta"><div><span class="pill">Project 05</span><div class="title">Name Plate</div><div class="desc">Coming soon.</div></div><span class="go">&rarr;</span></div></a>
+        <a class="pcard w5" href="#p5" style="--c:var(--pink);--c-deep:#cc1f5f;--c-tint:#ffeef4"><div class="ph"><img src="images/P5_final.jpg" alt="Name Plate" loading="lazy"></div><div class="meta"><div><span class="pill">Project 05</span><div class="title">Name Plate</div><div class="desc">My name carved in birch on the Carvey, with a red acrylic inlay.</div></div><span class="go">&rarr;</span></div></a>
         <a class="pcard w7" href="#p6" style="--c:var(--mint);--c-deep:#2a7a64;--c-tint:#ebf6f2"><div class="ph"><img src="images/P6_street.jpg" alt="Final Project" loading="lazy"></div><div class="meta"><div><span class="pill">Project 06</span><div class="title">Final Project</div><div class="desc">Transamerica Pyramid lamp — pitch, plan and live 3D model.</div></div><span class="go">&rarr;</span></div></a>
       </div>
 
@@ -861,14 +861,151 @@
 
     <!-- PROJECT 05 -->
     <div class="page proj" id="p5" style="--c:var(--pink);--c-deep:#cc1f5f;--c-tint:#ffeef4">
-      <header class="proj-hero no-img">
+      <header class="proj-hero">
         <div class="txt">
-          <div class="eyebrow"><span class="pill">Project 05</span><span class="rest">Engr 2</span></div>
-          <h1>Name Plate</h1>
-          <p class="soon-note">Write-up in progress &mdash; check back soon.</p>
+          <div class="eyebrow"><span class="pill">Project 05</span><span class="rest">Engr 2 &middot; Carvey CNC + laser cutter</span></div>
+          <h1>Name Plate<br><span class="accent">Birch with a Red Acrylic Inlay</span></h1>
+          <p class="home-lede">I carved my full name into &frac12;&Prime; birch plywood on the Carvey, then pressed red &#8539;&Prime; acrylic letters from the laser cutter into the pockets.</p>
         </div>
+        <figure><img src="images/P5_final.jpg" alt="Finished birch plywood name plate reading AENGUS in red acrylic letters set into the wood, with decorative slots and holes at each end" onclick="openLB(this.src)"><figcaption>Fig 1. The finished name plate.</figcaption></figure>
       </header>
 
+      <p>This page goes through the project in order. First is what I made and why, then the research I did and how I set up the carve. After that is the acrylic inlay and why the letters didn't fit at first, my time log, a reflection, and photos of the finished plate.</p>
+
+      <h2>Overview</h2>
+      <p>The goal of Project 5 was to make a name plate on the Carvey, the desktop CNC router in the Maker Lab. I carved my full name, AENGUS (Gus is short for it), into a piece of &frac12;&Prime; birch plywood. Then I cut the letters out of red &#8539;&Prime; acrylic on the laser cutter and pressed them into the carved pockets. The birch was provided, and I picked red because it contrasts nicely with the light wood. The slots and small holes at each end are just decoration.</p>
+      <p>This one was a one-shot build. I did the whole thing in one session outside of class on Tuesday, Dec. 1, and turned it in on Dec. 3.</p>
+
+      <h2>Research</h2>
+      <p>The <a href="https://www.scu.edu/engineering/makerlab/tools--equipment/carvey/" target="_blank">Maker Lab's Carvey page</a> covers the basics. The Carvey is a 3-axis CNC mill that cuts wood, plastic, and metal, and it runs on <a href="https://easel.inventables.com/" target="_blank">Easel</a>, Inventables' free web-based design software. According to the <a href="https://easel.com/partners/machines/inventables-carvey" target="_blank">Carvey's specs</a>, it has an 11.6&Prime; &times; 8&Prime; work area and a spindle that runs at 12,000 RPM, and it takes &#8539;&Prime; shank bits.</p>
+      <p>Most of what I learned came from the <a href="https://discuss.inventables.com/" target="_blank">Inventables community forum</a>. I used it to choose a bit and to answer the questions I had along the way. People there recommend downcut bits for plywood (<a href="https://discuss.inventables.com/t/cutting-plywood-with-a-downcut-bit/21687" target="_blank">here's one thread</a>). A downcut bit pushes the wood fibers down as it cuts instead of pulling them up, so the top edge stays clean instead of splintering. I went with a <a href="https://site.inventables.com/technologies/solid-carbide-fish-tail-downcut-spiral-bit-1-8-in-d" target="_blank">&#8539;&Prime; fishtail downcut bit</a>, which Inventables sells for inlays and fine detail.</p>
+
+      <h2>Design &amp; Carve</h2>
+      <p>I laid out the plate in Easel. AENGUS sits in the middle in a bold italic font, pocketed into the face of the wood, with the decorative slots and holes at each end.</p>
+      <p>The &#8539;&Prime; bit was a trade-off. It's a fairly large bit, so it cut faster than a smaller one would have, and the downcut kept the edges clean. But a round bit can't cut a sharp inside corner, and that came back to bite me with the inlay.</p>
+      <div class="goal-row">
+        <div class="goal-cell">
+          <div class="goal-label">Bit</div>
+          <div class="goal-body">&#8539;&Prime; fishtail downcut<br>Clean top edges</div>
+        </div>
+        <div class="goal-cell">
+          <div class="goal-label">Feed Rate</div>
+          <div class="goal-body">20&nbsp;in/min<br>Turned up to speed the carve</div>
+        </div>
+        <div class="goal-cell">
+          <div class="goal-label">Carve Time</div>
+          <div class="goal-body">2&nbsp;hr 45&nbsp;min<br>&frac12;&Prime; birch plywood</div>
+        </div>
+      </div>
+      <p>I turned the feed rate up to 20&nbsp;in/min to speed up the carve. I didn't go any higher because I was worried about the plunge speed. Even so, the carve took 2 hours and 45 minutes.</p>
+
+      <h2>Acrylic Inlay</h2>
+      <p>Once the carve was running, I exported the design from Easel as an SVG and opened it in <a href="https://www.coreldraw.com/" target="_blank">CorelDRAW</a> to make the cut file for the acrylic. I traced each letter and snapped my trace line to the inside edge of the letter's outline, so the acrylic letters would come out a hair smaller than the pockets instead of bigger. I cut them from &#8539;&Prime; red acrylic with the same laser settings as Project 2 (30% speed, 100% power).</p>
+
+      <p class="sub-head">The laser would only raster</p>
+      <p>At first, the laser cutter wouldn't cut the letters out. It only rastered them, even though my lines were set to hairline, which is what tells the laser to cut instead of engrave. I went back through every part of the process to find the problem. It turned out that when I opened the SVG in CorelDRAW, the line color was converted to CMYK, and the laser's vector cut is picky about only cutting RGB colors. The lines were black either way, so on screen nothing looked wrong. Once I switched them to RGB, the laser cut them. Other people have hit the same problem (<a href="https://sawmillcreek.org/showthread.php?p=3101449" target="_blank">forum thread</a>), and some labs' laser guides say cut lines <a href="https://mddp.artsrn.ualberta.ca/?p=174" target="_blank">must be RGB and hairline</a>. I'm really glad I did test cuts first.</p>
+      <p><strong>What I learned:</strong> check the color mode when you move a file between programs. Two colors that look the same on screen can act completely differently on the machine.</p>
+
+      <p class="sub-head">The letters didn't fit</p>
+      <div class="img-pair">
+        <div>
+          <img src="images/P5_letters_dont_fit.jpg" class="lightbox-thumb" onclick="openLB(this.src)" alt="Red acrylic AENGUS letters resting on top of their carved pockets in the birch plate because their corners are too sharp to drop in" style="width:100%;display:block;">
+          <div class="img-caption">Fig 2a. Before sanding: the letters sit on top of the pockets because their corners catch on the wood.</div>
+        </div>
+        <div>
+          <img src="images/P5_letter_sanding.jpg" class="lightbox-thumb" onclick="openLB(this.src)" alt="Red acrylic N resting on a yellow sanding sponge next to my thumb, with its corners sanded round" style="width:100%;display:block;">
+          <div class="img-caption">Fig 2b. Sanding the corners off the N. My thumb is there for scale.</div>
+        </div>
+      </div>
+      <p>When I tried to press the letters into the pockets, none of them fit (Fig 2a). The straight edges were fine, but the corners caught on the wood.</p>
+      <p>The reason is the bit. The laser beam is so thin that the acrylic letters came out with sharp corners. The Carvey's bit is a &#8539;&Prime; cylinder, so it can't get all the way into a corner. Every inside corner of a pocket ends up rounded to the bit's radius, which is 1/16&Prime; (<a href="https://www.hubs.com/knowledge-base/sharp-corners-in-cnc-machining/" target="_blank">more on why CNC inside corners are always rounded</a>). Fig 3 shows what that looks like. A sharp letter corner can't sit in a rounded pocket corner.</p>
+
+      <div class="goal-row" style="margin-bottom:10px">
+        <div class="goal-cell">
+          <div class="goal-label">1 &middot; Laser-cut letter</div>
+          <svg viewBox="0 0 260 200" role="img" aria-label="A red acrylic letter with a sharp corner" style="width:100%;height:auto;display:block;font-family:var(--sans)">
+            <defs><clipPath id="p5-clip-a"><rect x="0" y="0" width="260" height="200" rx="12"/></clipPath></defs>
+            <g clip-path="url(#p5-clip-a)">
+              <rect x="0" y="0" width="260" height="200" fill="#efede8"/>
+              <rect x="50" y="60" width="230" height="160" fill="#c62828"/>
+            </g>
+            <circle cx="50" cy="60" r="8" fill="none" stroke="#0b0b0a" stroke-width="2"/>
+            <text x="64" y="44" font-size="15" font-weight="600" fill="#0b0b0a">sharp corner</text>
+          </svg>
+          <p class="img-caption" style="margin:12px 0 0">The laser beam is so thin that the acrylic letters come out with sharp corners.</p>
+        </div>
+        <div class="goal-cell">
+          <div class="goal-label">2 &middot; Carvey pocket</div>
+          <svg viewBox="0 0 260 200" role="img" aria-label="A pocket carved in wood with a rounded corner, with the round bit drawn in the corner" style="width:100%;height:auto;display:block;font-family:var(--sans)">
+            <defs><clipPath id="p5-clip-b"><rect x="0" y="0" width="260" height="200" rx="12"/></clipPath></defs>
+            <g clip-path="url(#p5-clip-b)">
+              <rect x="0" y="0" width="260" height="200" fill="#ecdcbc"/>
+              <path d="M50,100 A40,40 0 0 1 90,60 L280,60 L280,220 L50,220 Z" fill="#c9a874"/>
+              <path d="M50,60 L90,60 A40,40 0 0 0 50,100 Z" fill="#ff4d8b" fill-opacity=".6"/>
+            </g>
+            <path d="M50,122 L50,60 L112,60" fill="none" stroke="#0b0b0a" stroke-width="2" stroke-dasharray="5 4"/>
+            <circle cx="90" cy="100" r="40" fill="rgba(255,255,255,.45)" stroke="#0b0b0a" stroke-width="2"/>
+            <path d="M84,100 H96 M90,94 V106" stroke="#0b0b0a" stroke-width="2"/>
+            <text x="140" y="106" font-size="16" font-weight="600" fill="#0b0b0a">&#8539;&Prime; bit</text>
+            <text x="58" y="44" font-size="15" font-weight="600" fill="#0b0b0a">wood left in the corner</text>
+          </svg>
+          <p class="img-caption" style="margin:12px 0 0">The bit is round, so it can't reach into the corner. Every inside corner of the pocket keeps a 1/16&Prime; radius.</p>
+        </div>
+        <div class="goal-cell">
+          <div class="goal-label">3 &middot; Why it didn't fit</div>
+          <svg viewBox="0 0 260 200" role="img" aria-label="The sharp letter corner overlapping the leftover wood in the rounded pocket corner, with a dashed line showing where to sand" style="width:100%;height:auto;display:block;font-family:var(--sans)">
+            <defs>
+              <clipPath id="p5-clip-c"><rect x="0" y="0" width="260" height="200" rx="12"/></clipPath>
+              <pattern id="p5-hatch" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="7" height="7" fill="#c62828"/><line x1="0" y1="0" x2="0" y2="7" stroke="#fff" stroke-width="3"/></pattern>
+            </defs>
+            <g clip-path="url(#p5-clip-c)">
+              <rect x="0" y="0" width="260" height="200" fill="#ecdcbc"/>
+              <path d="M50,100 A40,40 0 0 1 90,60 L280,60 L280,220 L50,220 Z" fill="#c9a874"/>
+              <rect x="50" y="60" width="230" height="160" fill="#c62828" opacity=".55"/>
+              <path d="M50,60 L90,60 A40,40 0 0 0 50,100 Z" fill="url(#p5-hatch)"/>
+            </g>
+            <path d="M50,100 A40,40 0 0 1 90,60" fill="none" stroke="#0b0b0a" stroke-width="2" stroke-dasharray="4 3"/>
+            <text x="58" y="44" font-size="15" font-weight="600" fill="#0b0b0a">corner hits the wood</text>
+            <text x="112" y="140" font-size="14" fill="#fff" font-weight="600">sand to the</text>
+            <text x="112" y="158" font-size="14" fill="#fff" font-weight="600">dashed line</text>
+          </svg>
+          <p class="img-caption" style="margin:12px 0 0">The sharp corner of the letter lands on that leftover wood. Sanding it round lets the letter press in.</p>
+        </div>
+      </div>
+      <div class="img-caption">Fig 3. Why the letters didn't fit. The corner radius is exaggerated so it's easy to see.</div>
+
+      <p>To fix it, I sanded the corners off every letter by hand until they matched the rounded corners of the pockets (Fig 2b). After that, each letter press-fit into its pocket without any glue. On a CNC, the usual ways around this are a smaller bit, which leaves a smaller radius, or "dogbone" cuts that clear the wood out of each corner (<a href="https://portlandcnc.squarespace.com/blog/2018/3/tackling-internal-corners-on-a-cnc-router" target="_blank">Portland CNC explains both</a>).</p>
+      <p>Last, I sanded all the edges and corners of the plate with 120-grit sandpaper so it's more comfortable to hold.</p>
+      <p><strong>What I learned:</strong> design for the tool, not just the drawing. The bit size decides what shapes the Carvey can actually make.</p>
+
+      <h2>Time Log</h2>
+      <p>I did the whole project in one session outside of class on Dec. 1. It took about 4 hours, and most of that was the Carvey running.</p>
+      <table class="log-table">
+        <thead><tr><th>When</th><th>Step</th><th>Activity &amp; Reflection</th></tr></thead>
+        <tbody>
+          <tr><td>Dec. 1</td><td>Research</td><td><span class="log-where">Outside class</span>Read the Inventables forum to pick a bit and answer my other questions. Chose the &#8539;&Prime; fishtail downcut bit for a faster carve and clean edges.</td></tr>
+          <tr><td>Dec. 1</td><td>Design</td><td><span class="log-where">Outside class</span>Laid out AENGUS and the decorative slots and holes in Easel, and turned the feed rate up to 20&nbsp;in/min.</td></tr>
+          <tr><td>Dec. 1</td><td>Carve</td><td><span class="log-where">Outside class</span>Carved the letter pockets, slots, and holes in &frac12;&Prime; birch on the Carvey. The carve took 2 hours and 45 minutes, and the downcut bit left clean edges.</td></tr>
+          <tr><td>Dec. 1</td><td>Trace</td><td><span class="log-where">Outside class</span>While the Carvey ran, exported the SVG from Easel and traced the letters in CorelDRAW, snapping to the inside edge of the outline.</td></tr>
+          <tr><td>Dec. 1</td><td>Laser cut</td><td><span class="log-where">Outside class</span>The laser would only raster at first. Troubleshot every step with test cuts and found the CMYK vs. RGB problem, then cut the letters from red acrylic.</td></tr>
+          <tr><td>Dec. 1</td><td>Fit &amp; sand</td><td><span class="log-where">Outside class</span>The letters didn't fit because of the rounded pocket corners. Sanded the corners of every letter until they press-fit, then sanded the plate's edges with 120 grit.</td></tr>
+          <tr><td>Dec. 3</td><td>Turned in</td><td>Turned in the finished name plate.</td></tr>
+        </tbody>
+      </table>
+      <p>Total: about 4 hours, including the 2 hour 45 minute carve.</p>
+
+      <h2>Reflection</h2>
+      <p>This was my first project on the Carvey, and it made me think differently than the earlier machines did. The 3D printer in Project 4 is additive. It builds the part up layer by layer, so I only had to think about the shape I wanted. The laser cutter in Projects 1 to 3 is subtractive like the Carvey, but its beam is so thin that what I drew is basically what I got. On the Carvey, the shape of the tool ends up in the part. The &#8539;&Prime; bit leaves a radius in every inside corner, so I had to think about how the part would be cut, not just how it should look.</p>
+      <p>Even so, I think having both machines be subtractive is what made the fit work. They cut from opposite directions. The Carvey removed wood from inside the letter outlines to make the pockets, and the laser removed acrylic from around the outlines to free the letters. Tracing on the inside edge of the line, plus the laser's kerf, meant the acrylic letters came out a little smaller than the pockets instead of bigger. So the corners were the only places that didn't fit, and those were easy to sand.</p>
+      <p>The bit choice was the big trade-off. The &#8539;&Prime; downcut bit carved fast and accurately, and the edges came out clean. But I paid for it later by sanding the corners off every letter by hand, and a big bit also limits how much detail you can carve, so the plate ended up simpler than it could have been. Next time I'd give myself more time and use a smaller bit. It would leave smaller corners and let me carve more detailed, decorative patterns.</p>
+      <p>Overall, the project was valuable. I learned the whole Carvey workflow from Easel to the finished carve, I learned to choose a bit on purpose, and the laser problem reminded me why test cuts are worth it. Doing it all in one session didn't leave room for a second version, but the plate came out clean and every letter fits.</p>
+
+      <h2>Final Display</h2>
+      <p>Here's the finished name plate (Fig 1). The red letters are pressed into their pockets in the birch, the slots and holes frame the name at each end, and the edges are sanded smooth. I didn't measure the plate before turning it in, so the sizes in Fig 4 are estimates from the photos. It's about 8&frac12;&Prime; long, 2&frac34;&Prime; tall, and &frac12;&Prime; thick, and each letter is about an inch tall. Fig 2b also shows a letter next to my thumb for scale.</p>
+      <div class="img-wrap">
+        <img src="images/P5_scale.jpg" class="lightbox-thumb" onclick="openLB(this.src)" alt="The finished AENGUS name plate on a wooden table with dimension lines showing it is about 8 and a half inches long and 2 and three quarter inches tall" style="width:100%;display:block;">
+        <div class="img-caption">Fig 4. The finished plate with approximate dimensions: about 8&frac12;&Prime; &times; 2&frac34;&Prime;, cut from &frac12;&Prime; birch plywood. Click to enlarge.</div>
+      </div>
       <footer>&copy; Digital Notebook &mdash; Gus &mdash; 2026</footer>
     </div>
 
@@ -1432,7 +1569,7 @@ var BC = {
   about:{p:[['Home','home']]},
   contact:{p:[['Home','home']]}
 };
-var PROJ = {"p1": {"n": "01", "t": "Design Notebook", "c": "var(--ochre)", "deep": "#9a6a00", "tint": "#fdf5e2", "img": "images/P1_notebook_cover.jpg"}, "p2": {"n": "02", "t": "Acrylic LED Sign", "c": "var(--teal)", "deep": "#1f5c58", "tint": "#e9f2f1", "img": "images/P2_v3_lit.jpg"}, "p3": {"n": "03", "t": "2D to 3D", "c": "var(--peach)", "deep": "#c4501c", "tint": "#fff1e8", "img": "images/P3_front.jpg"}, "p4": {"n": "04", "t": "Phone Stand", "c": "var(--lavender)", "deep": "#5b3fc9", "tint": "#f3effd", "img": "images/P4_charging.jpg"}, "p5": {"n": "05", "t": "Name Plate", "c": "var(--pink)", "deep": "#cc1f5f", "tint": "#ffeef4", "img": null}, "p6": {"n": "06", "t": "Final Project", "c": "var(--mint)", "deep": "#2a7a64", "tint": "#ebf6f2", "img": "images/P6_street.jpg"}};
+var PROJ = {"p1": {"n": "01", "t": "Design Notebook", "c": "var(--ochre)", "deep": "#9a6a00", "tint": "#fdf5e2", "img": "images/P1_notebook_cover.jpg"}, "p2": {"n": "02", "t": "Acrylic LED Sign", "c": "var(--teal)", "deep": "#1f5c58", "tint": "#e9f2f1", "img": "images/P2_v3_lit.jpg"}, "p3": {"n": "03", "t": "2D to 3D", "c": "var(--peach)", "deep": "#c4501c", "tint": "#fff1e8", "img": "images/P3_front.jpg"}, "p4": {"n": "04", "t": "Phone Stand", "c": "var(--lavender)", "deep": "#5b3fc9", "tint": "#f3effd", "img": "images/P4_charging.jpg"}, "p5": {"n": "05", "t": "Name Plate", "c": "var(--pink)", "deep": "#cc1f5f", "tint": "#ffeef4", "img": "images/P5_final.jpg"}, "p6": {"n": "06", "t": "Final Project", "c": "var(--mint)", "deep": "#2a7a64", "tint": "#ebf6f2", "img": "images/P6_street.jpg"}};
 var ORDER = ['p1','p2','p3','p4','p5','p6'];
 
 // ── Routing: every page has its own #address, so Back works and links can be shared ──
