@@ -110,7 +110,7 @@
 
     /* reading column + wide breakouts */
     .page > * { max-width: 760px; }
-    .page > .wide, .page > .img-wrap, .page > .img-pair, .page > .goal-row, .page > .log-table { max-width: 1180px; }
+    .page > .wide, .page > .img-wrap, .page > .img-pair, .page > .goal-row, .page > .log-table, .page > .gallery3 { max-width: 1180px; }
     .page > footer { max-width: none; }
     .page > .full { max-width: none; }
 
@@ -269,7 +269,7 @@
     @media (min-width: 1360px) {
       .page.proj > .toc { display: block; position: fixed; z-index: 20; right: var(--gutter); top: 112px; width: 220px; max-width: none; opacity: 0; transform: translateY(8px); pointer-events: none; transition: opacity .35s var(--ease), transform .35s var(--ease); }
       .page.proj > .toc.show { opacity: 1; transform: none; pointer-events: auto; }
-      .page.proj > .img-wrap, .page.proj > .img-pair, .page.proj > .goal-row, .page.proj > .log-table { max-width: min(1180px, calc(100vw - var(--rail-w) - 16px - 3 * var(--gutter) - 220px)); }
+      .page.proj > .img-wrap, .page.proj > .img-pair, .page.proj > .goal-row, .page.proj > .log-table, .page.proj > .gallery3, .page.proj > .wide { max-width: min(1180px, calc(100vw - var(--rail-w) - 16px - 3 * var(--gutter) - 220px)); }
     }
     .toc .k { font-size: 11px; font-weight: 600; letter-spacing: .2em; text-transform: uppercase; color: var(--muted); margin-bottom: 12px; }
     .toc a { display: flex; align-items: center; gap: 10px; padding: 6px 0; font-size: 14px; color: var(--muted); text-decoration: none; transition: color .2s; }
@@ -364,6 +364,43 @@
     .budget small { display: block; color: var(--muted); font-size: 15px; }
     .budget .tot td { border-top: 2px solid var(--ink); font: 600 26px var(--display); padding-top: 14px; }
 
+    /* single-slide plan (final project) */
+    .s-lamp { display: grid; grid-template-columns: 560px 1fr; grid-template-rows: auto 1fr; gap: 4px 40px; }
+    .s-lamp .s-head .s-h2 { margin-bottom: 22px; }
+    .s-lamp .s-l { display: flex; flex-direction: column; gap: 18px; min-height: 0; }
+    .s-lamp .s-why { padding: 20px 26px; }
+    .s-lamp .s-why p { font-size: 21px; line-height: 1.4; }
+    .s-lamp .s-list { margin: 0; gap: 10px; font-size: 21px; line-height: 1.35; }
+    .s-lamp .s-list li::before { top: 9px; width: 12px; height: 12px; }
+    .s-lamp .parts { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+    .s-lamp .mcard { padding: 18px 20px; border-top-width: 7px; }
+    .s-lamp .mh { margin-bottom: 10px; gap: 10px; }
+    .s-lamp .mt { font-size: 12px; letter-spacing: .1em; white-space: nowrap; }
+    .s-lamp .mw { font: 500 19px/1.3 var(--display) !important; margin: 0 !important; letter-spacing: -0.01em; }
+    .s-lamp .s-r { display: flex; flex-direction: column; gap: 16px; min-height: 0; }
+    .gantt.g5 { font-size: 18px; padding: 18px 24px; }
+    .gantt.g5 .g-row { grid-template-columns: 290px repeat(5, 1fr); min-height: 44px; }
+    .gantt.g5 .g-head span { text-align: center; }
+    .gantt.g5 .g-head span:first-child { text-align: left; }
+    .g-row i.todo { background: repeating-linear-gradient(135deg, var(--m) 0 7px, transparent 7px 13px); box-shadow: inset 0 0 0 2px var(--m); }
+    .g-hours { min-height: 40px !important; }
+    .g-hours span { text-align: center; font: 500 20px var(--display); color: var(--ink); }
+    .g-hours span:first-child { text-align: left; font: 600 14px var(--sans); letter-spacing: .16em; text-transform: uppercase; color: var(--muted); }
+    .b-row { padding: 18px 24px; }
+    .b-cells { display: grid; grid-template-columns: 1.5fr 1fr 1fr 1fr .8fr; gap: 14px; }
+    .b-cells div { display: flex; flex-direction: column; gap: 4px; border-top: 1px solid var(--hairline); padding-top: 10px; font-size: 15px; color: var(--muted); }
+    .b-cells b { font: 500 26px var(--display); color: var(--ink); }
+    .b-cells .tot { border-top: 2px solid var(--ink); }
+    .b-cells .tot b { color: var(--c-deep); }
+    /* three-up photo row */
+    .gallery3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin: 36px 0 24px; }
+    .gallery3 img { border-radius: var(--r-md); }
+    .gallery3 .img-caption { margin-bottom: 0; }
+    /* home: how this site is organized */
+    .site-guide { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; background: var(--oat); border-radius: var(--r-xl); padding: 10px; margin: -8px 0 28px; max-width: none !important; }
+    .site-guide div { background: var(--paper); border-radius: var(--r-md); padding: 18px 22px; font-size: 15px; color: var(--body); line-height: 1.5; }
+    .site-guide .k { font-size: 11px; font-weight: 600; letter-spacing: .2em; text-transform: uppercase; color: var(--ink); margin-bottom: 6px; display: block; }
+
     /* present mode */
     .present-ui { display: none; }
     .deck.presenting { position: fixed; inset: 0; z-index: 2000; margin: 0; background: #0b0b0a; display: grid; place-items: center; max-width: none !important; }
@@ -421,7 +458,7 @@
       #scrim { position: fixed; inset: 0; z-index: 95; background: rgba(11,11,10,.3); }
       #scrim.on { display: block; }
       #main { padding: 24px 16px 96px; }
-      .goal-row, .img-pair { grid-template-columns: 1fr; }
+      .goal-row, .img-pair, .gallery3, .site-guide { grid-template-columns: 1fr; }
       .hero-stack { height: 340px; }
       .next-proj { grid-template-columns: 1fr; padding: 24px 12px 12px; border-radius: var(--r-xl); }
       .next-proj .k, .next-proj .t { padding: 0 10px; }
@@ -495,13 +532,18 @@
       </section>
 
       <div class="section-head" id="projects-grid"><h2>Engr 2 projects</h2><p>Click a project to read the full write-up.</p></div>
+      <div class="site-guide" aria-label="How this site is organized">
+        <div><span class="k">Finding projects</span>The six cards below are my Engr 2 projects, in order. Open one by clicking its card, or use the numbered links 01&ndash;06 in the sidebar (the Menu button on a phone).</div>
+        <div><span class="k">On each project page</span>Every write-up follows the same order: overview, research, design and build, time log, reflection, and final photos. A Next project card at the bottom takes you to the next one.</div>
+        <div><span class="k">Final project &amp; archive</span>Project 06 is my final project, a desk lamp, with my plan slide and my original pitch. My older Engr 110 team project is in the Archive at the bottom of this page.</div>
+      </div>
       <div class="bento">
         <a class="pcard w5" href="#p1" style="--c:var(--ochre);--c-deep:#9a6a00;--c-tint:#fdf5e2"><div class="ph"><img src="images/P1_notebook_cover.jpg" alt="Design Notebook" loading="lazy"></div><div class="meta"><div><span class="pill">Project 01</span><div class="title">Design Notebook</div><div class="desc">Laser-cut windows framing layered two-color vinyl.</div></div><span class="go">&rarr;</span></div></a>
         <a class="pcard w7" href="#p2" style="--c:var(--teal);--c-deep:#1f5c58;--c-tint:#e9f2f1"><div class="ph"><img src="images/P2_v3_lit.jpg" alt="Acrylic LED Sign" loading="lazy"></div><div class="meta"><div><span class="pill">Project 02</span><div class="title">Acrylic LED Sign</div><div class="desc">An edge-lit Narnia lamppost, three versions deep.</div></div><span class="go">&rarr;</span></div></a>
         <a class="pcard w7" href="#p3" style="--c:var(--peach);--c-deep:#c4501c;--c-tint:#fff1e8"><div class="ph"><img src="images/P3_front.jpg" alt="2D to 3D" loading="lazy"></div><div class="meta"><div><span class="pill">Project 03</span><div class="title">2D to 3D</div><div class="desc">A Bluetooth speaker rehoused in laser-cut plywood.</div></div><span class="go">&rarr;</span></div></a>
         <a class="pcard w5" href="#p4" style="--c:var(--lavender);--c-deep:#5b3fc9;--c-tint:#f3effd"><div class="ph"><img src="images/P4_charging.jpg" alt="Phone Stand" loading="lazy"></div><div class="meta"><div><span class="pill">Project 04</span><div class="title">Phone Stand</div><div class="desc">A 3D-printed charging stand sized to my phone.</div></div><span class="go">&rarr;</span></div></a>
         <a class="pcard w5" href="#p5" style="--c:var(--pink);--c-deep:#cc1f5f;--c-tint:#ffeef4"><div class="ph"><img src="images/P5_final.jpg" alt="Name Plate" loading="lazy"></div><div class="meta"><div><span class="pill">Project 05</span><div class="title">Name Plate</div><div class="desc">My name carved in birch on the Carvey, with a red acrylic inlay.</div></div><span class="go">&rarr;</span></div></a>
-        <a class="pcard w7" href="#p6" style="--c:var(--mint);--c-deep:#2a7a64;--c-tint:#ebf6f2"><div class="ph"><img src="images/P6_street.jpg" alt="Final Project" loading="lazy"></div><div class="meta"><div><span class="pill">Project 06</span><div class="title">Final Project</div><div class="desc">Transamerica Pyramid lamp — pitch, plan and live 3D model.</div></div><span class="go">&rarr;</span></div></a>
+        <a class="pcard w7" href="#p6" style="--c:var(--mint);--c-deep:#2a7a64;--c-tint:#ebf6f2"><div class="ph"><img src="images/P6_lamp_pink.jpg" alt="Final Project" loading="lazy"></div><div class="meta"><div><span class="pill">Project 06</span><div class="title">Final Project</div><div class="desc">My clamp work light turned into a desk lamp, with a printed shade and a laser-cut acrylic stand.</div></div><span class="go">&rarr;</span></div></a>
       </div>
 
       <div class="section-head" style="margin-top:120px"><h2>From the archive</h2><p>Engr 110 &middot; Spring 2026 &middot; Team project</p></div>
@@ -1013,22 +1055,227 @@
     <div class="page proj" id="p6" style="--c:var(--mint);--c-deep:#2a7a64;--c-tint:#ebf6f2">
       <header class="proj-hero">
         <div class="txt">
-          <div class="eyebrow"><span class="pill">Project 06</span><span class="rest">Engr 2 &middot; Prusa + Epilog + Carvey</span></div>
-          <h1>Final Project<br><span class="accent">Transamerica Pyramid Lamp</span></h1>
-          <p class="home-lede">An 18-inch scale model of San Francisco&rsquo;s Transamerica Pyramid in PLA and plywood &mdash; and it lights up from inside. Pitched Nov 10, delivered Dec 3.</p>
+          <div class="eyebrow"><span class="pill">Project 06</span><span class="rest">Engr 2 &middot; 3D printer + laser cutter + vinyl</span></div>
+          <h1>Final Project<br><span class="accent">Clamp Light Desk Lamp</span></h1>
+          <p class="home-lede">My clamp work light used to hang off a glass bottle full of water. I gave it a 3D printed shade and a laser-cut acrylic stand, so now it's a real desk lamp.</p>
         </div>
-        <figure><img src="images/P6_street.jpg" alt="The Transamerica Pyramid against a bright blue sky, seen down a San Francisco street" onclick="openLB(this.src)"><figcaption>Fig 1. The Transamerica Pyramid &mdash; reference photo.</figcaption></figure>
+        <figure><img src="images/P6_lamp_side.jpg" alt="The finished lamp: a white 3D printed shade on the bulb socket, with the clamp gripping a clear acrylic stand" onclick="openLB(this.src)"><figcaption>Fig 1. The finished lamp, clamped to its acrylic stand.</figcaption></figure>
       </header>
 
-      <h2>The pitch</h2>
-      <p>Four slides: the idea, the machines, and the plan. Press <strong>Present</strong> for full screen and use the arrow keys, or scroll through them here. The model on the first slide is live &mdash; drag it to look around.</p>
+      <p>This page goes through my final project in order. It starts with my one-slide plan and timeline, then what I built and why, the research, the design of the shade and the stand, and the build. After that is my time log, a reflection, and photos of the finished lamp. I originally pitched a different project, a Transamerica Pyramid lamp, and that pitch is at the bottom of the page.</p>
+
+      <h2>Plan &amp; Timeline</h2>
+      <p>Here's my plan on one slide: the problem, my goals, the two parts I made, the timeline, and the budget. Press <strong>Present</strong> to view it full screen. My written plan is also available as a PDF.</p>
+
+      <section class="deck wide" id="deck-plan" aria-label="Final project plan and timeline slide">
+        <div class="deck-bar">
+          <div class="deck-title"><span class="pill">Plan</span><span class="rest">1 slide &middot; Updated Dec. 2026</span></div>
+          <div class="deck-actions">
+            <a class="btn btn-ghost" href="files/Final_Project_Plan_Gus.pdf" download>Plan PDF <span class="arr">&darr;</span></a>
+            <button class="btn btn-primary present-btn" type="button">Present <span class="arr">&#9654;</span></button>
+          </div>
+        </div>
+
+        <div class="slide-frame"><div class="slide s-lamp">
+          <div class="s-head">
+            <div class="eyebrow"><span class="pill">Final project &middot; Plan &amp; timeline</span><span class="rest">Engr 2 &middot; Gus &middot; Fall 2026</span></div>
+            <h3 class="s-h2">Clamp light <span class="accent">&rarr; desk lamp</span></h3>
+          </div>
+          <div class="s-l">
+            <div class="s-why">
+              <div class="k">The problem</div>
+              <p>My desk has no clamp point at the right height, so my clamp work light hangs off a glass bottle full of water. That's a disaster waiting to happen.</p>
+            </div>
+            <ul class="s-list">
+              <li><b>Mounting:</b> a stand that holds the lamp at the right height and keeps its pivot joint.</li>
+              <li><b>Light:</b> diffuse light into the room, not just onto my desk.</li>
+              <li><b>Looks:</b> I want it to look good!</li>
+            </ul>
+            <div class="parts">
+              <div class="mcard" style="--m:#5b3fc9;--mt:#f3effd">
+                <div class="mh"><span class="pill">Shade</span><span class="mt">3D printer</span></div>
+                <p class="mw">Thin printed shade from Printables, plus a custom collar that threads onto the bulb socket.</p>
+              </div>
+              <div class="mcard" style="--m:#c4501c;--mt:#fff1e8">
+                <div class="mh"><span class="pill">Stand</span><span class="mt">Laser cutter</span></div>
+                <p class="mw">22&Prime; arm of &frac14;&Prime; clear acrylic with a bump for the clamp, screwed to my desk, plus a vinyl G.</p>
+              </div>
+            </div>
+          </div>
+          <div class="s-r">
+            <div class="gantt g5">
+              <div class="g-row g-head"><span></span><span>Mon<br><small>Nov 30</small></span><span>Tue<br><small>Dec 1</small></span><span>Wed<br><small>Dec 2</small></span><span>Thu<br><small>Dec 3</small></span><span>Next<br><small>Before break</small></span></div>
+              <div class="g-row"><span>Measure clamp, draw stand</span><i style="--a:1;--b:2;--m:#c4501c"></i><i style="--a:3;--b:4;--m:#c4501c"></i></div>
+              <div class="g-row"><span>Shade file + collar CAD</span><i style="--a:3;--b:4;--m:#5b3fc9"></i></div>
+              <div class="g-row"><span>Laser cut + drill acrylic</span><i style="--a:3;--b:4;--m:#c4501c"></i></div>
+              <div class="g-row"><span>Print shade (PETG, then PLA)</span><i style="--a:3;--b:5;--m:#5b3fc9"></i></div>
+              <div class="g-row"><span>Assemble + vinyl G</span><i style="--a:4;--b:5;--m:#3b3a37"></i></div>
+              <div class="g-row"><span>Mount to my desk</span><i class="todo" style="--a:5;--b:6;--m:#2a7a64"></i></div>
+              <div class="g-row g-hours"><span>Hours</span><span>2.5</span><span>&ndash;</span><span>2.5</span><span>2</span><span>&ndash;</span></div>
+              <p class="g-note">All of the build is outside class time, about 7 hours in total. The lamp works now. Mounting it to my desk is the last step.</p>
+            </div>
+            <div class="budget b-row">
+              <div class="k">Budget</div>
+              <div class="b-cells">
+                <div><span>&frac14;&Prime; clear acrylic, 12&times;24</span><b>$16</b></div>
+                <div><span>PLA, about 100&nbsp;g</span><b>~$2</b></div>
+                <div><span>M4 screws + nuts</span><b>RSL</b></div>
+                <div><span>Bulb + socket</span><b>Had</b></div>
+                <div class="tot"><span>Total</span><b>~$18</b></div>
+              </div>
+            </div>
+          </div>
+        </div></div>
+
+        <div class="present-ui" aria-hidden="true">
+          <button type="button" data-act="prev" aria-label="Previous slide">&larr;</button>
+          <span class="count">1 / 1</span>
+          <button type="button" data-act="next" aria-label="Next slide">&rarr;</button>
+          <button type="button" data-act="exit" class="exit">Exit <small>Esc</small></button>
+        </div>
+      </section>
+
+      <h2>Overview</h2>
+      <p>I use cheap clamp work lights in my room. They're easy to mount and can point in any direction, and they work great on my bed frame. My desk, though, doesn't have anything to clamp to at the right height. My fix was to clamp the lamp to a tall glass bottle full of water, which got it high enough but was a disaster waiting to happen.</p>
+      <p>For my final project, I turned that lamp into a real desk lamp using the machines in the Maker Lab. I made two parts:</p>
+      <ul>
+        <li><strong>A 3D printed lampshade</strong> that diffuses the light into the room. It replaces the original metal reflector and threads onto the same bulb socket.</li>
+        <li><strong>A laser-cut acrylic stand</strong> that holds the lamp at the right height above my desk. The lamp's own clamp grips a bump on the stand, so the pivot joint still works.</li>
+      </ul>
+      <p>The bulb is a color-changing smart bulb that I control from my phone, and I already had it and the socket.</p>
+
+      <p class="sub-head">Why I switched projects</p>
+      <p>I originally pitched an 18&Prime; model of the Transamerica Pyramid that lit up from inside (the pitch is at the bottom of this page). In the week before the final project, I realized there was no way I could get it done in time, so I switched to the lamp. I'm much happier with this direction. It's something I use every day, and the shade diffuses the light so well that I want to print about five more, one for every lamp in my room.</p>
+
+      <h2>Research</h2>
+      <p>I didn't design the shade from scratch. I started from a <a href="https://www.printables.com/model/72773-lamp-shade" target="_blank">lamp shade model on Printables</a> and adapted it to fit my lamp. The shade wall is only about one layer thick, which is why it diffuses the light so well. Because it's so thin, I wanted it to be strong, so I first tried PETG. Prusa describes PETG as <a href="https://help.prusa3d.com/article/petg_2059" target="_blank">especially suitable for mechanical parts</a>. That print failed overnight, so the final shade is PLA.</p>
+      <p>For the screws, I measured the thread diameter at 0.15&Prime;. That's about 3.8&nbsp;mm, which makes them <a href="https://get-it-made.co.uk/thread/m4-metric-thread" target="_blank">M4 screws</a> (4&nbsp;mm nominal).</p>
+      <p>For the acrylic, I found out the hard way that &frac14;&Prime; is thick for a laser cutter. Other people cutting &frac14;&Prime; plastic on an Epilog report needing <a href="https://sawmillcreek.org/archive/index.php/t-257386.html" target="_blank">multiple passes</a>, depending on the laser's power.</p>
+
+      <h2>Design: The Shade</h2>
+      <p>The narrow end of the shade has a hub with three spokes. The lamp's original metal reflector attaches at the bulb socket, so the new shade had to attach there too. I measured the socket with calipers and designed a collar that sits in the shade's hub and threads onto the socket (Fig 2b).</p>
+      <div class="img-pair">
+        <div>
+          <img src="images/P6_shade_cad.jpg" class="lightbox-thumb" onclick="openLB(this.src)" alt="CAD render of the cone-shaped lamp shade with a three-spoke hub at the narrow end" style="width:100%;display:block;">
+          <div class="img-caption">Fig 2a. The lamp shade from Printables.</div>
+        </div>
+        <div>
+          <img src="images/P6_collar_cad.jpg" class="lightbox-thumb" onclick="openLB(this.src)" alt="CAD render of the custom collar: an outer ring with three notches and an inner ring sized to the bulb socket" style="width:100%;display:block;">
+          <div class="img-caption">Fig 2b. My collar. The notches line up with the shade's spokes, and the inner ring is sized to the socket.</div>
+        </div>
+      </div>
+      <p>I glued the collar into the shade with super glue. The fit on the collar's inner ring was tight enough that I could thread it right onto the bulb socket, so no other hardware holds the shade on (Fig 3b).</p>
+      <div class="img-pair">
+        <div>
+          <img src="images/P6_collar_topdown.jpg" class="lightbox-thumb" onclick="openLB(this.src)" alt="Looking into the white printed shade at the yellow collar glued into its three-spoke hub" style="width:100%;display:block;">
+          <div class="img-caption">Fig 3a. The yellow collar glued into the shade's hub.</div>
+        </div>
+        <div>
+          <img src="images/P6_collar_threaded.jpg" class="lightbox-thumb" onclick="openLB(this.src)" alt="The shade hanging from the black bulb socket, with the yellow collar threaded onto the socket" style="width:100%;display:block;">
+          <div class="img-caption">Fig 3b. The collar threaded onto the bulb socket.</div>
+        </div>
+      </div>
+
+      <h2>Design: The Stand</h2>
+      <p>I drew the stand in CorelDRAW (Fig 4) and cut it from one 12&times;24&Prime; sheet of &frac14;&Prime; clear acrylic. It has three pieces:</p>
+      <ul>
+        <li><strong>The arm:</strong> a 22&Prime; tall curved piece that screws to the edge of my desk and holds the lamp up.</li>
+        <li><strong>A second layer at the bottom</strong> that doubles up the arm where it mounts to the desk.</li>
+        <li><strong>The bump:</strong> a small rounded piece that sits on the top of the arm as a second layer. The lamp's clamp grips it.</li>
+      </ul>
+      <div class="img-wrap">
+        <img src="images/P6_stand_cad.jpg" class="lightbox-thumb" onclick="openLB(this.src)" alt="CorelDRAW screen showing the stand layout on a 24 by 12 inch page: the long curved arm, a square bottom layer, and the small rounded bump, each with screw holes" style="width:100%;display:block;">
+        <div class="img-caption">Fig 4. The stand laid out in CorelDRAW on the 12&times;24&Prime; sheet: the arm along the bottom, the bottom layer at top right, and the bump at far right. Click to enlarge.</div>
+      </div>
+      <p>The bump took the most measuring. I took a lot of measurements inside the lamp's clamp and shaped the bump to match, so the clamp fits it snugly (Fig 5a). The second layers are held on with M4 screws and nuts from the RSL. Holes along the bottom let me screw the stand straight into my desk. I knew a freestanding stand would need serious weight to keep the lamp from tipping, and my desk is butcher block, so I went with a permanent mount instead.</p>
+      <div class="img-pair">
+        <div>
+          <img src="images/P6_clamp_closeup.jpg" class="lightbox-thumb" onclick="openLB(this.src)" alt="The black jaws of the lamp clamp wrapped around the rounded acrylic bump, which is bolted to the arm with two socket head screws" style="width:100%;display:block;">
+          <div class="img-caption">Fig 5a. The clamp gripping the bump, which is bolted to the arm with two M4 screws.</div>
+        </div>
+        <div>
+          <img src="images/P6_table_mount.jpg" class="lightbox-thumb" onclick="openLB(this.src)" alt="The bottom of the clear acrylic arm against a workbench edge, with the second layer screwed on and the overhang at the bottom" style="width:100%;display:block;">
+          <div class="img-caption">Fig 5b. The bottom of the arm with its second layer, held against the edge of a workbench. That's where it'll screw into my desk.</div>
+        </div>
+      </div>
+      <p>For decoration, I cut a G on the vinyl cutter and stuck it on the arm (Fig 6). This part was quick because I was already comfortable with the vinyl cutter from my design notebook in Project 1.</p>
+      <div class="img-wrap">
+        <img src="images/P6_stand_sticker.jpg" class="lightbox-thumb" onclick="openLB(this.src)" alt="The clear acrylic arm standing up with a black vinyl G sticker and the bump bolted on near the top" style="width:100%;max-width:440px;display:block;">
+        <div class="img-caption">Fig 6. The arm with the vinyl G and the bump bolted on. Click to enlarge.</div>
+      </div>
+
+      <h2>Build</h2>
+      <p class="sub-head">Laser cutting the acrylic</p>
+      <p>Cutting the acrylic was the worst part of the project by far. I was using the entire area of a new $16 sheet, so I needed it to be right the first time. My test cut went perfectly. Then, for a reason I still can't explain, the real cut right after it shifted to the left by about 1&frac12;&Prime;. It cut about an inch off the left and bottom of the arm. The bottom layer now overhangs the arm by about the same inch (Fig 5b). It still works, but I wanted all of that space for mounting to my desk.</p>
+      <p>The settings were a problem too. At 20% speed and 100% power, the laser didn't make it all the way through the &frac14;&Prime; acrylic. That might be because I left the paper on both sides. I had to run the job four times, and even then the screw holes didn't cut all the way through, so I drilled them out and widened them by hand. Most of my time on this project went into prepping and finishing the acrylic.</p>
+      <div class="goal-row">
+        <div class="goal-cell">
+          <div class="goal-label">Laser Settings</div>
+          <div class="goal-body">20% speed, 100% power<br>Run 4 times</div>
+        </div>
+        <div class="goal-cell">
+          <div class="goal-label">Material</div>
+          <div class="goal-body">&frac14;&Prime; clear acrylic<br>One 12&times;24&Prime; sheet, $16</div>
+        </div>
+        <div class="goal-cell">
+          <div class="goal-label">Hardware</div>
+          <div class="goal-body">M4 screws + nuts<br>Holes drilled by hand</div>
+        </div>
+      </div>
+
+      <p class="sub-head">Printing the shade</p>
+      <p>My first shade print was in PETG for strength, since the shade is only about one layer thick. It failed after I had left the Maker Lab for the evening on Dec. 2. The next day I reprinted it in PLA, and that one worked. Between the shade and the collar, I used about 100&nbsp;g of filament.</p>
+
+      <p class="sub-head">Assembly</p>
+      <p>On Dec. 3 I glued the collar into the shade, threaded the shade onto the socket, bolted the bump and the bottom layer onto the arm, and put on the vinyl G. The lamp is finished and works. The last step is to screw the stand into my desk, which I'll do before winter break.</p>
+
+      <h2>Time Log</h2>
+      <p>The build took about 7 hours over three days, all outside of class. My pitch was in class.</p>
+      <table class="log-table">
+        <thead><tr><th>When</th><th>Step</th><th>Activity &amp; Reflection</th></tr></thead>
+        <tbody>
+          <tr><td>Nov. 10</td><td>Pitch</td><td><span class="log-where">In class</span>Pitched the Transamerica Pyramid lamp (slides at the bottom of this page).</td></tr>
+          <tr><td>Late Nov.</td><td>Switch</td><td>In the week before the final project, I realized there was no way to finish the pyramid in time. I switched to turning my clamp light into a desk lamp and wrote a new plan.</td></tr>
+          <tr><td>Nov. 30</td><td>Stand design</td><td><span class="log-where">Outside class &middot; 2.5 hr</span>Measured the inside of the lamp's clamp with calipers and started drawing the stand in CorelDRAW.</td></tr>
+          <tr><td>Dec. 2</td><td>Shade, collar, laser cut</td><td><span class="log-where">Outside class &middot; 2.5 hr</span>Finished the stand file, downloaded the shade, and designed the collar to fit the socket. Laser cut the acrylic: the test cut was perfect, but the real cut shifted 1&frac12;&Prime; and took four passes. Drilled out the screw holes. Started the shade in PETG, but it failed after I left for the night.</td></tr>
+          <tr><td>Dec. 3</td><td>Reprint &amp; assemble</td><td><span class="log-where">Outside class &middot; 2 hr</span>Reprinted the shade in PLA, glued in the collar, and threaded it onto the socket. Bolted on the second layers with M4 screws and added the vinyl G. The lamp is finished.</td></tr>
+          <tr><td>Before break</td><td>Mount</td><td><span class="log-where">Planned</span>Screw the stand into my butcher block desk.</td></tr>
+        </tbody>
+      </table>
+      <p>Total: about 7 hours to design and build, plus the pitch.</p>
+
+      <h2>Reflection</h2>
+      <p>Switching projects was the right call. The pyramid was too big for the time I had, and the lamp solves a real problem on my desk. I'm also happier with how it turned out than I expected. The shade diffuses the light really well, and I want to print about five more for the other lamps in my room.</p>
+      <p>This project pulled together almost everything from the semester. I used calipers to measure the clamp and the socket like I did for the speaker in Project 3, adapted a downloaded model like the phone stand in Project 4, laser cut the stand like Projects 2 and 3, and made a vinyl sticker like Project 1. The vinyl went fast because I already knew the machine. Knowing the machines already meant most of my time could go into measuring and fit, and both the collar and the bump fit snugly.</p>
+      <p>The acrylic was the frustrating part. I was thorough with testing, and I don't think I could have tested any better, since the test cut went perfectly right before the real cut shifted. The cut-through problem and the four passes took a lot of time, and I still had to drill the holes by hand. The PETG failure also taught me something. I chose it for strength, but PLA ended up working fine for the shade.</p>
+      <p>If I did it again, I'd change the look of the stand more than how it works. Right now it's more than stable enough. But I think it would look better with a thinner, more slender arm that's double layered the whole way for rigidity. I'd still keep the bump, or make it part of the second layer so the clamp sits recessed into the arm, which would be cool. I also wish white &frac14;&Prime; acrylic had been available in 12&times;24&Prime;, because it would stay cleaner looking than clear, but that wasn't an option.</p>
+
+      <h2>Final Display</h2>
+      <p>Here's the finished lamp. The arm is 22&Prime; tall, and the lamp's clamp grips the bump at the top, so the lamp can still pivot like before (Fig 1). Because the bulb is a smart bulb, I can change the color from my phone, and the shade spreads the light evenly in any color (Figs 7a&ndash;7c). For Figs 7a&ndash;7c, I clamped the lamp straight to the edge of a Maker Lab workbench to show off the light. In Fig 7a, you can see the lamp's original metal reflector sitting on the table behind it, along with my name plate from Project 5.</p>
+      <div class="gallery3">
+        <div>
+          <img src="images/P6_lamp_white.jpg" class="lightbox-thumb" onclick="openLB(this.src)" alt="The lamp glowing warm white, hanging off the edge of a Maker Lab workbench" style="width:100%;display:block;">
+          <div class="img-caption">Fig 7a. Warm white.</div>
+        </div>
+        <div>
+          <img src="images/P6_lamp_pink.jpg" class="lightbox-thumb" onclick="openLB(this.src)" alt="The lamp glowing bright pink, lighting up the workbench leg and floor" style="width:100%;display:block;">
+          <div class="img-caption">Fig 7b. Pink.</div>
+        </div>
+        <div>
+          <img src="images/P6_lamp_blue.jpg" class="lightbox-thumb" onclick="openLB(this.src)" alt="The lamp glowing light blue at the edge of the workbench" style="width:100%;display:block;">
+          <div class="img-caption">Fig 7c. Blue.</div>
+        </div>
+      </div>
+
+      <h2>Original Pitch: Transamerica Pyramid</h2>
+      <p>This is where my final project started. On Nov. 10, I pitched an 18&Prime; model of San Francisco's Transamerica Pyramid that would light up from inside, made with the 3D printer, the laser cutter, and the Carvey. I switched to the desk lamp in the week before the final project, so these slides show the original idea and plan, not what I built. Press <strong>Present</strong> for full screen and use the arrow keys, or scroll through them here. The model on the first slide is live, so you can drag it to look around.</p>
 
       <section class="deck wide" id="deck" aria-label="Final project pitch slides">
         <div class="deck-bar">
           <div class="deck-title"><span class="pill">Pitch</span><span class="rest">4 slides &middot; Nov 10, 2026</span></div>
           <div class="deck-actions">
             <a class="btn btn-ghost" href="files/Final_Project_Pitch_Gus.pdf" download>PDF <span class="arr">&darr;</span></a>
-            <button class="btn btn-primary" type="button" id="present-btn">Present <span class="arr">&#9654;</span></button>
+            <button class="btn btn-primary present-btn" type="button" id="present-btn">Present <span class="arr">&#9654;</span></button>
           </div>
         </div>
 
@@ -1569,7 +1816,7 @@ var BC = {
   about:{p:[['Home','home']]},
   contact:{p:[['Home','home']]}
 };
-var PROJ = {"p1": {"n": "01", "t": "Design Notebook", "c": "var(--ochre)", "deep": "#9a6a00", "tint": "#fdf5e2", "img": "images/P1_notebook_cover.jpg"}, "p2": {"n": "02", "t": "Acrylic LED Sign", "c": "var(--teal)", "deep": "#1f5c58", "tint": "#e9f2f1", "img": "images/P2_v3_lit.jpg"}, "p3": {"n": "03", "t": "2D to 3D", "c": "var(--peach)", "deep": "#c4501c", "tint": "#fff1e8", "img": "images/P3_front.jpg"}, "p4": {"n": "04", "t": "Phone Stand", "c": "var(--lavender)", "deep": "#5b3fc9", "tint": "#f3effd", "img": "images/P4_charging.jpg"}, "p5": {"n": "05", "t": "Name Plate", "c": "var(--pink)", "deep": "#cc1f5f", "tint": "#ffeef4", "img": "images/P5_final.jpg"}, "p6": {"n": "06", "t": "Final Project", "c": "var(--mint)", "deep": "#2a7a64", "tint": "#ebf6f2", "img": "images/P6_street.jpg"}};
+var PROJ = {"p1": {"n": "01", "t": "Design Notebook", "c": "var(--ochre)", "deep": "#9a6a00", "tint": "#fdf5e2", "img": "images/P1_notebook_cover.jpg"}, "p2": {"n": "02", "t": "Acrylic LED Sign", "c": "var(--teal)", "deep": "#1f5c58", "tint": "#e9f2f1", "img": "images/P2_v3_lit.jpg"}, "p3": {"n": "03", "t": "2D to 3D", "c": "var(--peach)", "deep": "#c4501c", "tint": "#fff1e8", "img": "images/P3_front.jpg"}, "p4": {"n": "04", "t": "Phone Stand", "c": "var(--lavender)", "deep": "#5b3fc9", "tint": "#f3effd", "img": "images/P4_charging.jpg"}, "p5": {"n": "05", "t": "Name Plate", "c": "var(--pink)", "deep": "#cc1f5f", "tint": "#ffeef4", "img": "images/P5_final.jpg"}, "p6": {"n": "06", "t": "Final Project", "c": "var(--mint)", "deep": "#2a7a64", "tint": "#ebf6f2", "img": "images/P6_lamp_side.jpg"}};
 var ORDER = ['p1','p2','p3','p4','p5','p6'];
 
 // ── Routing: every page has its own #address, so Back works and links can be shared ──
@@ -1700,54 +1947,64 @@ var revealCheck = function () {};
   window.addEventListener('resize', function () { requestAnimationFrame(revealCheck); });
 })();
 
-// ── Pitch deck: scale slides, present mode, lazy 3D viewer ─────────
+// ── Slide decks: scale slides, present mode, lazy 3D viewer ─────────
 (function () {
-  var deck = document.getElementById('deck');
-  if (!deck) return;
-  var frames = Array.prototype.slice.call(deck.querySelectorAll('.slide-frame'));
-  var count = deck.querySelector('.present-ui .count');
-  var cur = 0;
+  var decks = Array.prototype.slice.call(document.querySelectorAll('.deck'));
+  if (!decks.length) return;
+  var exits = [];
 
-  function fit() { frames.forEach(function (f) { f.firstElementChild.style.setProperty('--z', (f.clientWidth / 1600) || 0.5); }); }
-  if ('ResizeObserver' in window) { var ro = new ResizeObserver(fit); frames.forEach(function (f) { ro.observe(f); }); }
-  window.addEventListener('resize', fit);
+  decks.forEach(function (deck) {
+    var frames = Array.prototype.slice.call(deck.querySelectorAll('.slide-frame'));
+    var count = deck.querySelector('.present-ui .count');
+    var cur = 0;
 
-  function go(i) {
-    cur = Math.max(0, Math.min(frames.length - 1, i));
-    frames.forEach(function (f, j) { f.classList.toggle('cur', j === cur); });
-    count.textContent = (cur + 1) + ' / ' + frames.length;
+    function fit() { frames.forEach(function (f) { f.firstElementChild.style.setProperty('--z', (f.clientWidth / 1600) || 0.5); }); }
+    if ('ResizeObserver' in window) { var ro = new ResizeObserver(fit); frames.forEach(function (f) { ro.observe(f); }); }
+    window.addEventListener('resize', fit);
+
+    function go(i) {
+      cur = Math.max(0, Math.min(frames.length - 1, i));
+      frames.forEach(function (f, j) { f.classList.toggle('cur', j === cur); });
+      if (count) count.textContent = (cur + 1) + ' / ' + frames.length;
+      fit();
+    }
+    function present(i) {
+      deck.classList.add('presenting'); document.body.classList.add('no-scroll');
+      go(i || 0);
+      if (deck.requestFullscreen) deck.requestFullscreen().catch(function () {});
+    }
+    function exit() {
+      if (!deck.classList.contains('presenting')) return;
+      deck.classList.remove('presenting'); document.body.classList.remove('no-scroll');
+      frames.forEach(function (f) { f.classList.remove('cur'); });
+      if (document.fullscreenElement) document.exitFullscreen().catch(function () {});
+      requestAnimationFrame(fit);
+    }
+    exits.push(exit);
+
+    var btn = deck.querySelector('.present-btn');
+    if (btn) btn.addEventListener('click', function () { present(0); });
+    frames.forEach(function (f, i) { f.addEventListener('dblclick', function () { if (!deck.classList.contains('presenting')) present(i); }); });
+    deck.querySelector('.present-ui').addEventListener('click', function (e) {
+      var b = e.target.closest('button'); if (!b) return;
+      var a = b.dataset.act; if (a === 'prev') go(cur - 1); else if (a === 'next') go(cur + 1); else exit();
+    });
+    deck.addEventListener('click', function (e) {
+      if (!deck.classList.contains('presenting') || e.target.closest('model-viewer, .present-ui, .deck-bar')) return;
+      go(e.clientX > window.innerWidth / 2 ? cur + 1 : cur - 1);
+    });
+    document.addEventListener('keydown', function (e) {
+      if (!deck.classList.contains('presenting')) return;
+      if (['ArrowRight', 'ArrowDown', 'PageDown', ' ', 'Enter'].indexOf(e.key) > -1) { e.preventDefault(); go(cur + 1); }
+      else if (['ArrowLeft', 'ArrowUp', 'PageUp', 'Backspace'].indexOf(e.key) > -1) { e.preventDefault(); go(cur - 1); }
+      else if (e.key === 'Home') go(0); else if (e.key === 'End') go(frames.length - 1);
+      else if (e.key === 'Escape') exit();
+    });
+    document.addEventListener('fullscreenchange', function () { if (!document.fullscreenElement && deck.classList.contains('presenting')) exit(); });
     fit();
-  }
-  function present(i) {
-    deck.classList.add('presenting'); document.body.classList.add('no-scroll');
-    go(i || 0);
-    if (deck.requestFullscreen) deck.requestFullscreen().catch(function () {});
-  }
-  function exit() {
-    deck.classList.remove('presenting'); document.body.classList.remove('no-scroll');
-    frames.forEach(function (f) { f.classList.remove('cur'); });
-    if (document.fullscreenElement) document.exitFullscreen().catch(function () {});
-    requestAnimationFrame(fit);
-  }
-  window.deckPresent = present; window.deckExit = exit;
-  document.getElementById('present-btn').addEventListener('click', function () { present(0); });
-  frames.forEach(function (f, i) { f.addEventListener('dblclick', function () { if (!deck.classList.contains('presenting')) present(i); }); });
-  deck.querySelector('.present-ui').addEventListener('click', function (e) {
-    var b = e.target.closest('button'); if (!b) return;
-    var a = b.dataset.act; if (a === 'prev') go(cur - 1); else if (a === 'next') go(cur + 1); else exit();
   });
-  deck.addEventListener('click', function (e) {
-    if (!deck.classList.contains('presenting') || e.target.closest('model-viewer, .present-ui')) return;
-    go(e.clientX > window.innerWidth / 2 ? cur + 1 : cur - 1);
-  });
-  document.addEventListener('keydown', function (e) {
-    if (!deck.classList.contains('presenting')) return;
-    if (['ArrowRight', 'ArrowDown', 'PageDown', ' ', 'Enter'].indexOf(e.key) > -1) { e.preventDefault(); go(cur + 1); }
-    else if (['ArrowLeft', 'ArrowUp', 'PageUp', 'Backspace'].indexOf(e.key) > -1) { e.preventDefault(); go(cur - 1); }
-    else if (e.key === 'Home') go(0); else if (e.key === 'End') go(frames.length - 1);
-    else if (e.key === 'Escape') exit();
-  });
-  document.addEventListener('fullscreenchange', function () { if (!document.fullscreenElement && deck.classList.contains('presenting')) exit(); });
+
+  window.deckExit = function () { exits.forEach(function (x) { x(); }); };
 
   // load the 3D viewer only when the Final Project page is opened
   var loaded = false;
@@ -1755,9 +2012,8 @@ var revealCheck = function () {};
     if (loaded) return; loaded = true;
     var s = document.createElement('script'); s.type = 'module'; s.src = 'vendor/model-viewer-3.5.0.min.js';
     document.head.appendChild(s);
-    deck.querySelectorAll('model-viewer[data-src]').forEach(function (mv) { mv.setAttribute('src', mv.dataset.src); });
+    document.querySelectorAll('model-viewer[data-src]').forEach(function (mv) { mv.setAttribute('src', mv.dataset.src); });
   };
-  fit();
 })();
 
 // ── Lightbox ─────────────────────────────────────────────────────
